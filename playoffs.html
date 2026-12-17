@@ -402,10 +402,10 @@ a.reel-card .reel-play{color:var(--paper-hi)}
 
   <!-- ═══ TRIVIA ═══════════════════════════════════════════ -->
   <div class="sect"><h2>Trivia</h2></div>
-  <p style="text-align:justify">Three head coaches in NFL history have won twenty or more playoff games. Name them. The board below holds the ten coaches with the most playoff wins of all time. Type a name and press Submit. Spelling is graded generously. Three wrong guesses and the board locks.</p>
+  <p style="text-align:justify">Three head coaches in NFL history have won twenty or more playoff games. Name them. The board below holds the ten coaches with the most playoff wins of all time. Type a name and press Submit. Spelling is graded generously.</p>
   <div id="rrq">
     <div class="rrq-row"><input type="text" placeholder="Type a coach" autocomplete="off" autocapitalize="words" spellcheck="false" aria-label="Coach name"><button type="button" class="rrq-go">Submit</button><button type="button" class="rrq-quit">Give up</button></div>
-    <div class="rrq-status"><span class="rrq-msg"></span><span><span class="rrq-strikes">Wrong: 0 of 3</span> &middot; <span class="rrq-count">0 of 10</span></span></div>
+    <div class="rrq-status"><span class="rrq-msg"></span><span><span class="rrq-strikes">Wrong: 0</span> &middot; <span class="rrq-count">0 of 10</span></span></div>
     <div class="tablewrap">
     <table class="rank">
       <tr><th>#</th><th>Coach</th><th style="text-align:right">Playoff Wins</th></tr>
@@ -473,7 +473,7 @@ a.reel-card .reel-play{color:var(--paper-hi)}
     </div>
 
     <div class="reel">
-      <p class="reel-cap">Nate asking his players if they plan to continue to play football or if they are also retiring before the playoffs:</p>
+      <p class="reel-cap">Nate asking Bucky Irving if he plans to play football during the playoffs:</p>
       <div class="reel-frame short"><iframe src="https://www.youtube.com/embed/M14pHTHKLyg?rel=0&amp;modestbranding=1&amp;playsinline=1" title="YouTube Short" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
       <p class="reel-link"><a href="https://www.youtube.com/shorts/M14pHTHKLyg" target="_blank" rel="noopener">Open on YouTube &#8599;</a></p>
     </div>
@@ -491,7 +491,7 @@ a.reel-card .reel-play{color:var(--paper-hi)}
     </div>
 
     <div class="reel">
-      <p class="reel-cap">When you check your phone and see that Rob didn&rsquo;t beat Nate in Week 14, so you have to take care of a quarterfinal matchup on your own:</p>
+      <p class="reel-cap">When Steve checks his phone and sees that Rob didn&rsquo;t beat Nate in Week 14, so he has to take care of a quarterfinal matchup on his own:</p>
       <div class="reel-frame"><iframe src="https://www.instagram.com/reel/DLAJSSIy1wC/embed/captioned/" title="Instagram reel" loading="lazy" allowtransparency="true" scrolling="no" frameborder="0" allowfullscreen></iframe></div>
       <p class="reel-link"><a href="https://www.instagram.com/reel/DLAJSSIy1wC/" target="_blank" rel="noopener">Open in Instagram &#8599;</a></p>
     </div>
@@ -559,8 +559,7 @@ a.reel-card .reel-play{color:var(--paper-hi)}
     row.dataset.done="1"; row.cells[1].textContent=a.n; row.cells[2].textContent=a.w; if(missed){row.classList.add("rrq-missed");} return true;}
   function end(text){over=true; A.forEach(function(a){reveal(a,true);}); msg.textContent=text; inp.disabled=true;
     box.querySelector(".rrq-go").disabled=true; box.querySelector(".rrq-quit").disabled=true;}
-  function miss(text){wrong++; stk.textContent="Wrong: "+wrong+" of 3";
-    if(wrong>=3){end(text+" That is three wrong. Locked out with "+got+" of 10.");} else {msg.textContent=text;}}
+  function miss(text){wrong++; stk.textContent="Wrong: "+wrong; msg.textContent=text;}
   function guess(){var v=inp.value, a=find(v);
     if(over||!norm(v)){return;}
     if(a&&a.near){miss("Close. He has 11, one short of the top ten.");}
